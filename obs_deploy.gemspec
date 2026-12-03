@@ -12,6 +12,7 @@ Gem::Specification.new do |spec|
 
   spec.summary       = 'OBS Deployment tool'
   spec.homepage      = 'https://openbuildservice.org'
+  spec.license       = 'MIT'
 
   spec.required_ruby_version = '>= 3.1.0'
 
